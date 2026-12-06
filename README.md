@@ -10,10 +10,10 @@ In Windows PowerShell, start the existing Ubuntu WSL distribution:
 wsl -d Ubuntu-24.04
 ```
 
-From the Ubuntu shell, build and boot the xv6 image with two harts:
+From the repository root in the Ubuntu shell, build and boot the xv6 image with two harts:
 
 ```bash
-cd "/mnt/c/Users/HP/Documents/OS record/OS CASE STUDY/case_study_14_rebuild/xv6-riscv"
+cd xv6-riscv
 make clean
 make -j4 DETFLAGS= qemu CPUS=2
 ```

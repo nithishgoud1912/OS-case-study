@@ -30,10 +30,10 @@ Open PowerShell or Windows Terminal and run:
 wsl -d Ubuntu-24.04
 ```
 
-The commands below are run inside the Ubuntu shell. The project path contains spaces, so keep the quotation marks:
+In the Ubuntu shell, navigate to your checkout of this repository. From its root, enter the bundled xv6 directory:
 
 ```bash
-cd "/mnt/c/Users/HP/Documents/OS record/OS CASE STUDY/case_study_14_rebuild/xv6-riscv"
+cd xv6-riscv
 ```
 
 Check the RISC-V compiler and QEMU are available:
